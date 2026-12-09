@@ -72,10 +72,10 @@ const PrintableInvoiceExporter = ({ invoices, selectedClass }) => {
                     </p>
                     <p>
                       <strong>Invoice Date:</strong>{" "}
-                      {DateFormatter("7/24/2026")}
+                      {DateFormatter("12/18/2026")}
                     </p>
                     <p>
-                      <strong>Due Date:</strong> {DateFormatter("09/08/2026")}
+                      <strong>Due Date:</strong> {DateFormatter("01/12/2027")}
                     </p>
                   </div>
                 </div>
