@@ -22,6 +22,7 @@ export const classes = [
   "Grade 1-Smart Start C",
   "Grade 2-Daphne A",
   "Grade 2-Daphne B",
+    "Grade 2-Daphne C",
   "Grade 3-Diamonds A",
   "Grade 3-Diamonds B",
   "Grade 4 A",
